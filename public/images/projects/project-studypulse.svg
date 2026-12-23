@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F2F6F5"/>
+  <rect x="44" y="42" width="712" height="366" rx="20" fill="#FFFFFF" stroke="#D8E2E0" stroke-width="2"/>
+  <rect x="74" y="72" width="140" height="16" rx="8" fill="#0F766E" fill-opacity="0.2"/>
+  <rect x="74" y="102" width="240" height="28" rx="8" fill="#141413" fill-opacity="0.88"/>
+  <rect x="74" y="156" width="206" height="218" rx="14" fill="#F7FAF9" stroke="#DCE5E3"/>
+  <rect x="94" y="178" width="110" height="12" rx="6" fill="#0F766E" fill-opacity="0.65"/>
+  <rect x="94" y="206" width="160" height="10" rx="5" fill="#C7D3D0"/>
+  <rect x="94" y="228" width="140" height="10" rx="5" fill="#DCE5E3"/>
+  <rect x="94" y="264" width="166" height="42" rx="10" fill="#E6F4F2"/>
+  <rect x="94" y="318" width="166" height="34" rx="10" fill="#FFFFFF" stroke="#DCE5E3"/>
+  <rect x="302" y="156" width="424" height="100" rx="14" fill="#0F766E" fill-opacity="0.08" stroke="#0F766E" stroke-opacity="0.25"/>
+  <rect x="326" y="182" width="150" height="14" rx="7" fill="#0F766E"/>
+  <rect x="326" y="208" width="280" height="10" rx="5" fill="#0F766E" fill-opacity="0.35"/>
+  <rect x="302" y="274" width="202" height="100" rx="14" fill="#FAF9F6" stroke="#E5E3DC"/>
+  <rect x="524" y="274" width="202" height="100" rx="14" fill="#FAF9F6" stroke="#E5E3DC"/>
+  <text x="698" y="86" text-anchor="end" fill="#6E6E68" font-family="ui-monospace, monospace" font-size="13">PREVIEW PLACEHOLDER</text>
+</svg>

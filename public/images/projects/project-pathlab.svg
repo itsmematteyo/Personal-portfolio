@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F5F3EE"/>
+  <g stroke="#DFDCD3" stroke-width="1">
+    <path d="M120 70V380M180 70V380M240 70V380M300 70V380M360 70V380M420 70V380M480 70V380M540 70V380M600 70V380M660 70V380"/>
+    <path d="M120 70H680M120 130H680M120 190H680M120 250H680M120 310H680M120 370H680"/>
+  </g>
+  <rect x="300" y="130" width="60" height="180" fill="#141413" fill-opacity="0.82"/>
+  <rect x="480" y="130" width="60" height="120" fill="#141413" fill-opacity="0.82"/>
+  <path d="M150 280L210 280L210 100L450 100L450 280L630 280" stroke="#0F766E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="150" cy="280" r="14" fill="#0F766E"/>
+  <circle cx="630" cy="280" r="14" fill="#141413"/>
+  <text x="680" y="408" text-anchor="end" fill="#6E6E68" font-family="ui-monospace, monospace" font-size="13">PATHFINDING PREVIEW</text>
+</svg>
